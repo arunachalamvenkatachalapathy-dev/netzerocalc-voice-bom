@@ -1,0 +1,17 @@
+.env
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+.DS_Store
+.agents/
+dist/
+.wrangler/
+pnpm-store/
+tools/
+
+env.yaml
+backend/env.yaml
